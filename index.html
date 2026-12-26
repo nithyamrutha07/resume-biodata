@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Resume and Biodata Builder</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header><h1>Resume & Biodata Builder</h1><p>Enter your details to generate your resume and biodata</p></header>
+<main><section class="card"><h2>Enter Your Details</h2><p>Fields marked * are required.</p>
+<form id="detailsForm">
+<h3>Personal Information</h3><div class="grid">
+<label>Full Name *<input name="fullName" required placeholder="Enter full name"></label>
+<label>Email *<input name="email" type="email" required placeholder="name@example.com"></label>
+<label>Phone Number *<input name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10-digit number"></label>
+<label>Date of Birth<input name="dob" type="date"></label>
+<label>Gender<select name="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option></select></label>
+<label>Nationality<input name="nationality" placeholder="e.g. Indian"></label>
+<label>Languages Known<input name="languages" placeholder="English, Kannada, Hindi"></label>
+<label>Address<input name="address" placeholder="City, State"></label></div>
+<h3>Education</h3><div class="grid">
+<label>Degree / Course<input name="degree" placeholder="e.g. B.E. Computer Science"></label>
+<label>College Name<input name="college" placeholder="College name"></label>
+<label>Study Period<input name="period" placeholder="e.g. 2024-2028"></label>
+<label>Previous Qualification<input name="previous" placeholder="e.g. PUC / Diploma"></label></div>
+<h3>Resume Details</h3><div class="grid">
+<label class="wide">Career Objective<textarea name="objective" rows="3" placeholder="Write your career objective"></textarea></label>
+<label>Technical Skills<input name="skills" placeholder="HTML, CSS, JavaScript"></label>
+<label>Projects<input name="projects" placeholder="Project title and description"></label>
+<label>Strengths<input name="strengths" placeholder="Teamwork, communication"></label>
+<label>Hobbies<input name="hobbies" placeholder="Reading, music"></label>
+<label class="wide">Declaration<textarea name="declaration" rows="2">I hereby declare that the information provided above is true to the best of my knowledge.</textarea></label>
+</div><button type="submit">Generate Resume & Biodata</button><button type="reset" class="light">Clear Form</button><p id="message"></p></form></section></main><footer>HTML • CSS • JavaScript • jQuery</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/script.js"></script></body></html>
